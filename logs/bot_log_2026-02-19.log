@@ -131,3 +131,5 @@
 [2026-02-19 03:50:16] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:reversal_sell|rsi:neutral|vol:low|side:sell | {"result": "ENTRY", "profit": 0, "success": 0}
 [2026-02-19 03:50:29] [ERROR] [ADAPTER] Failed to fetch Investing overview: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
 [2026-02-19 03:50:29] [ERROR] [ADAPTER] Failed detail fetch XAUUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 03:50:46] [ERROR] [ADAPTER] Failed detail fetch XAGUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 03:51:04] [ERROR] [ADAPTER] Failed detail fetch XPTUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
