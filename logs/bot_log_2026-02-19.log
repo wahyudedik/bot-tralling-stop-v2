@@ -1,0 +1,133 @@
+[2026-02-19 00:00:01] [ERROR] [ADAPTER] Failed to fetch Investing overview: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:00:01] [INFO] [SCHEDULER] Applied dynamic parameters | {"volatility": 0.30057403414139733, "margin_level": 365.7709865326321, "RISK_DAILY_DRAWDOWN_PCT": 3.0, "RISK_DISABLE_DAILY": "0", "SMALL_TRADE_WEIGHT_MODE": "ignore", "SMALL_TRADE_N_SECONDS": 60, "source_best_symbol": null, "trending_count": 0}
+[2026-02-19 00:00:01] [INFO] [ADAPTER] Scheduler applied with Investing overview | {"volatility": 0.30057403414139733, "margin_level": 365.7709865326321, "RISK_DAILY_DRAWDOWN_PCT": 3.0, "RISK_DISABLE_DAILY": "0", "SMALL_TRADE_WEIGHT_MODE": "ignore", "SMALL_TRADE_N_SECONDS": 60, "source_best_symbol": null, "trending_count": 0}
+[2026-02-19 00:00:25] [ERROR] [ADAPTER] Failed to fetch Investing overview: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:00:25] [ERROR] [ADAPTER] Failed detail fetch XAUUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:00:43] [ERROR] [ADAPTER] Failed detail fetch XAGUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:01:00] [ERROR] [ADAPTER] Failed detail fetch XPTUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:01:34] [INFO] [NOTIFICATION] Selected instrument: XAGUSD | {"type": "ALLOCATION"}
+[2026-02-19 00:02:35] [ERROR] [ADAPTER] Failed to fetch Investing overview: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:02:35] [ERROR] [ADAPTER] Failed detail fetch XAUUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:02:53] [ERROR] [ADAPTER] Failed detail fetch XAGUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:03:10] [ERROR] [ADAPTER] Failed detail fetch XPTUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:03:45] [INFO] [NOTIFICATION] Selected instrument: XAGUSD | {"type": "ALLOCATION"}
+[2026-02-19 00:04:47] [ERROR] [ADAPTER] Failed to fetch Investing overview: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:04:48] [ERROR] [ADAPTER] Failed detail fetch XAUUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:05:05] [ERROR] [ADAPTER] Failed detail fetch XAGUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:05:22] [ERROR] [ADAPTER] Failed detail fetch XPTUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:05:56] [INFO] [NOTIFICATION] Selected instrument: XAGUSD | {"type": "ALLOCATION"}
+[2026-02-19 00:06:57] [ERROR] [ADAPTER] Failed to fetch Investing overview: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:06:57] [ERROR] [ADAPTER] Failed detail fetch XAUUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:07:14] [ERROR] [ADAPTER] Failed detail fetch XAGUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:07:31] [ERROR] [ADAPTER] Failed detail fetch XPTUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:08:06] [INFO] [NOTIFICATION] Selected instrument: XAGUSD | {"type": "ALLOCATION"}
+[2026-02-19 00:09:07] [ERROR] [ADAPTER] Failed to fetch Investing overview: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:09:07] [ERROR] [ADAPTER] Failed detail fetch XAUUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:09:24] [ERROR] [ADAPTER] Failed detail fetch XAGUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:09:41] [ERROR] [ADAPTER] Failed detail fetch XPTUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:10:16] [INFO] [NOTIFICATION] Selected instrument: XAGUSD | {"type": "ALLOCATION"}
+[2026-02-19 00:11:16] [ERROR] [ADAPTER] Failed to fetch Investing overview: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:11:16] [ERROR] [ADAPTER] Failed detail fetch XAUUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:11:34] [ERROR] [ADAPTER] Failed detail fetch XAGUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:11:51] [ERROR] [ADAPTER] Failed detail fetch XPTUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:12:25] [INFO] [NOTIFICATION] Selected instrument: XAGUSD | {"type": "ALLOCATION"}
+[2026-02-19 00:13:26] [ERROR] [ADAPTER] Failed to fetch Investing overview: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:13:26] [ERROR] [ADAPTER] Failed detail fetch XAUUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:13:43] [ERROR] [ADAPTER] Failed detail fetch XAGUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:14:00] [ERROR] [ADAPTER] Failed detail fetch XPTUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:14:35] [INFO] [NOTIFICATION] Selected instrument: XAGUSD | {"type": "ALLOCATION"}
+[2026-02-19 00:15:42] [ERROR] [ADAPTER] Failed to fetch Investing overview: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:15:42] [ERROR] [ADAPTER] Failed detail fetch XAUUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:15:59] [ERROR] [ADAPTER] Failed detail fetch XAGUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:16:17] [ERROR] [ADAPTER] Failed detail fetch XPTUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:16:51] [INFO] [NOTIFICATION] Selected instrument: XAGUSD | {"type": "ALLOCATION"}
+[2026-02-19 00:17:52] [ERROR] [ADAPTER] Failed to fetch Investing overview: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:17:52] [ERROR] [ADAPTER] Failed detail fetch XAUUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:18:09] [ERROR] [ADAPTER] Failed detail fetch XAGUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:18:26] [ERROR] [ADAPTER] Failed detail fetch XPTUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:19:01] [INFO] [NOTIFICATION] Selected instrument: XAGUSD | {"type": "ALLOCATION"}
+[2026-02-19 00:20:03] [ERROR] [ADAPTER] Failed to fetch Investing overview: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:20:03] [ERROR] [ADAPTER] Failed detail fetch XAUUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:20:21] [ERROR] [ADAPTER] Failed detail fetch XAGUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:20:38] [ERROR] [ADAPTER] Failed detail fetch XPTUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:21:12] [INFO] [NOTIFICATION] Selected instrument: XAGUSD | {"type": "ALLOCATION"}
+[2026-02-19 00:22:13] [ERROR] [ADAPTER] Failed to fetch Investing overview: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:22:13] [ERROR] [ADAPTER] Failed detail fetch XAUUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:22:30] [ERROR] [ADAPTER] Failed detail fetch XAGUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:22:47] [ERROR] [ADAPTER] Failed detail fetch XPTUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:23:21] [INFO] [NOTIFICATION] Selected instrument: XAGUSD | {"type": "ALLOCATION"}
+[2026-02-19 00:24:24] [ERROR] [ADAPTER] Failed to fetch Investing overview: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:24:24] [ERROR] [ADAPTER] Failed detail fetch XAUUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:24:42] [ERROR] [ADAPTER] Failed detail fetch XAGUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:24:59] [ERROR] [ADAPTER] Failed detail fetch XPTUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:25:33] [INFO] [NOTIFICATION] Selected instrument: XAGUSD | {"type": "ALLOCATION"}
+[2026-02-19 00:26:34] [ERROR] [ADAPTER] Failed to fetch Investing overview: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:26:34] [ERROR] [ADAPTER] Failed detail fetch XAUUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:26:52] [ERROR] [ADAPTER] Failed detail fetch XAGUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:27:09] [ERROR] [ADAPTER] Failed detail fetch XPTUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:27:43] [INFO] [NOTIFICATION] Selected instrument: XAGUSD | {"type": "ALLOCATION"}
+[2026-02-19 00:28:58] [ERROR] [ADAPTER] Failed to fetch Investing overview: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:28:58] [ERROR] [ADAPTER] Failed detail fetch XAUUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:29:16] [ERROR] [ADAPTER] Failed detail fetch XAGUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:29:33] [ERROR] [ADAPTER] Failed detail fetch XPTUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:30:08] [INFO] [NOTIFICATION] Selected instrument: XAGUSD | {"type": "ALLOCATION"}
+[2026-02-19 00:31:09] [ERROR] [ADAPTER] Failed to fetch Investing overview: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:31:09] [ERROR] [ADAPTER] Failed detail fetch XAUUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:31:27] [ERROR] [ADAPTER] Failed detail fetch XAGUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:31:44] [ERROR] [ADAPTER] Failed detail fetch XPTUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:32:20] [INFO] [NOTIFICATION] Selected instrument: XAGUSD | {"type": "ALLOCATION"}
+[2026-02-19 00:33:21] [ERROR] [ADAPTER] Failed to fetch Investing overview: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:33:21] [ERROR] [ADAPTER] Failed detail fetch XAUUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:33:38] [ERROR] [ADAPTER] Failed detail fetch XAGUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:33:56] [ERROR] [ADAPTER] Failed detail fetch XPTUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:34:31] [INFO] [NOTIFICATION] Selected instrument: XAGUSD | {"type": "ALLOCATION"}
+[2026-02-19 00:36:24] [ERROR] [ADAPTER] Failed to fetch Investing overview: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:36:24] [ERROR] [ADAPTER] Failed detail fetch XAUUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:36:41] [ERROR] [ADAPTER] Failed detail fetch XAGUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:36:58] [ERROR] [ADAPTER] Failed detail fetch XPTUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:37:33] [INFO] [NOTIFICATION] Selected instrument: XAGUSD | {"type": "ALLOCATION"}
+[2026-02-19 00:38:53] [ERROR] [ADAPTER] Failed to fetch Investing overview: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:38:53] [ERROR] [ADAPTER] Failed detail fetch XAUUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:39:11] [ERROR] [ADAPTER] Failed detail fetch XAGUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:39:29] [ERROR] [ADAPTER] Failed detail fetch XPTUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 00:40:04] [INFO] [NOTIFICATION] Selected instrument: XAGUSD | {"type": "ALLOCATION"}
+[2026-02-19 03:43:44] [ERROR] [ADAPTER] Failed to fetch Investing overview: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 03:43:44] [ERROR] [ADAPTER] Failed detail fetch XAUUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 03:44:01] [ERROR] [ADAPTER] Failed detail fetch XAGUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 03:44:19] [ERROR] [ADAPTER] Failed detail fetch XPTUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 03:44:53] [INFO] [NOTIFICATION] Selected instrument: XAGUSD | {"type": "ALLOCATION"}
+[2026-02-19 03:44:54] [ERROR] [ADAPTER] Failed to fetch Investing overview: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 03:44:54] [INFO] [SCHEDULER] Applied dynamic parameters | {"volatility": 2.4051031162925134, "margin_level": 1000.0, "RISK_DAILY_DRAWDOWN_PCT": 6.0, "RISK_DISABLE_DAILY": "0", "SMALL_TRADE_WEIGHT_MODE": "halve", "SMALL_TRADE_N_SECONDS": 90, "source_best_symbol": null, "trending_count": 0}
+[2026-02-19 03:44:54] [INFO] [ADAPTER] Scheduler applied with Investing overview | {"volatility": 2.4051031162925134, "margin_level": 1000.0, "RISK_DAILY_DRAWDOWN_PCT": 6.0, "RISK_DISABLE_DAILY": "0", "SMALL_TRADE_WEIGHT_MODE": "halve", "SMALL_TRADE_N_SECONDS": 90, "source_best_symbol": null, "trending_count": 0}
+[2026-02-19 03:44:56] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:sell|rsi:oversold|vol:moderate|side:buy | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-19 03:45:04] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:sell|rsi:oversold|vol:moderate|side:buy | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-19 03:45:12] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:sell|rsi:oversold|vol:high|side:buy | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-19 03:45:21] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:sell|rsi:oversold|vol:low|side:buy | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-19 03:45:29] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:sell|rsi:oversold|vol:low|side:buy | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-19 03:45:37] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:sell|rsi:oversold|vol:low|side:buy | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-19 03:45:46] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:sell|rsi:oversold|vol:low|side:buy | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-19 03:45:54] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:buy|rsi:neutral|vol:low|side:buy | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-19 03:45:54] [ERROR] [ADAPTER] Failed to fetch Investing overview: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 03:45:54] [ERROR] [ADAPTER] Failed detail fetch XAUUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 03:46:11] [ERROR] [ADAPTER] Failed detail fetch XAGUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 03:46:29] [ERROR] [ADAPTER] Failed detail fetch XPTUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 03:47:04] [INFO] [NOTIFICATION] Selected instrument: XAGUSD | {"type": "ALLOCATION"}
+[2026-02-19 03:47:12] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:buy|rsi:neutral|vol:low|side:buy | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-19 03:47:25] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:reversal_sell|rsi:overbought|vol:low|side:sell | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-19 03:47:38] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:sell|rsi:oversold|vol:low|side:buy | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-19 03:47:47] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:sell|rsi:oversold|vol:low|side:buy | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-19 03:47:55] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:buy|rsi:neutral|vol:low|side:buy | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-19 03:48:10] [ERROR] [ADAPTER] Failed to fetch Investing overview: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 03:48:10] [ERROR] [ADAPTER] Failed detail fetch XAUUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 03:48:27] [ERROR] [ADAPTER] Failed detail fetch XAGUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 03:48:36] [ERROR] [ML_LOG] Failed to update ML brain: database is locked
+[2026-02-19 03:48:45] [ERROR] [ADAPTER] Failed detail fetch XPTUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 03:49:20] [INFO] [NOTIFICATION] Selected instrument: XAGUSD | {"type": "ALLOCATION"}
+[2026-02-19 03:49:34] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:sell|rsi:neutral|vol:low|side:sell | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-19 03:49:42] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:sell|rsi:oversold|vol:low|side:buy | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-19 03:49:50] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:sell|rsi:oversold|vol:low|side:buy | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-19 03:49:59] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:sell|rsi:oversold|vol:low|side:buy | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-19 03:50:08] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:buy|rsi:neutral|vol:low|side:buy | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-19 03:50:16] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:reversal_sell|rsi:neutral|vol:low|side:sell | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-19 03:50:29] [ERROR] [ADAPTER] Failed to fetch Investing overview: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>
+[2026-02-19 03:50:29] [ERROR] [ADAPTER] Failed detail fetch XAUUSD: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>

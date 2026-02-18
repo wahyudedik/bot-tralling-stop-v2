@@ -1,0 +1,113 @@
+[2026-02-16 21:34:03] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:sell|rsi:oversold|vol:low|side:buy | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-16 21:44:55] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:reversal_buy|rsi:oversold|vol:moderate|side:buy | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-16 21:45:01] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:buy|rsi:overbought|vol:low|side:sell | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-16 21:45:08] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:reversal_sell|rsi:overbought|vol:low|side:sell | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-16 21:45:13] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:reversal_sell|rsi:overbought|vol:low|side:sell | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-16 21:45:20] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:reversal_buy|rsi:neutral|vol:low|side:buy | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-16 21:45:25] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:reversal_buy|rsi:neutral|vol:low|side:buy | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-16 21:45:30] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:reversal_buy|rsi:neutral|vol:low|side:buy | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-16 21:45:36] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:reversal_sell|rsi:neutral|vol:low|side:sell | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-16 21:45:48] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:sell|rsi:oversold|vol:low|side:buy | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-16 21:45:53] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:sell|rsi:oversold|vol:low|side:buy | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-16 21:45:58] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:reversal_buy|rsi:oversold|vol:low|side:buy | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-16 21:46:10] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:reversal_sell|rsi:oversold|vol:low|side:sell | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-16 21:46:24] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:reversal_sell|rsi:neutral|vol:low|side:sell | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-16 21:46:29] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:reversal_sell|rsi:neutral|vol:low|side:sell | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-16 21:46:35] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:reversal_sell|rsi:neutral|vol:low|side:sell | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-16 21:46:40] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:reversal_buy|rsi:overbought|vol:low|side:buy | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-16 21:46:46] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:reversal_sell|rsi:neutral|vol:low|side:sell | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-16 21:46:51] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:reversal_sell|rsi:neutral|vol:low|side:sell | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-16 21:46:58] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:reversal_sell|rsi:neutral|vol:low|side:sell | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-16 21:47:08] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:sell|rsi:oversold|vol:low|side:buy | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-16 21:47:13] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:sell|rsi:oversold|vol:low|side:buy | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-16 21:47:18] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:reversal_buy|rsi:oversold|vol:low|side:buy | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-16 21:47:22] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:reversal_buy|rsi:oversold|vol:low|side:buy | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-16 21:47:28] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:buy|rsi:neutral|vol:low|side:buy | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-16 21:47:35] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:reversal_sell|rsi:neutral|vol:low|side:sell | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-16 21:47:40] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:reversal_sell|rsi:neutral|vol:low|side:sell | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-16 21:47:45] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:reversal_buy|rsi:overbought|vol:low|side:buy | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-16 21:47:56] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:reversal_sell|rsi:neutral|vol:low|side:sell | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-16 21:48:09] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:buy|rsi:overbought|vol:low|side:sell | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-16 21:48:14] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:buy|rsi:overbought|vol:low|side:sell | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-16 21:48:20] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:reversal_sell|rsi:overbought|vol:low|side:sell | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-16 21:48:26] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:reversal_sell|rsi:overbought|vol:low|side:sell | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-16 21:48:49] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:reversal_sell|rsi:neutral|vol:low|side:sell | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-16 21:49:00] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:reversal_sell|rsi:neutral|vol:low|side:sell | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-16 21:49:13] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:sell|rsi:neutral|vol:low|side:sell | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-16 21:49:18] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:reversal_buy|rsi:neutral|vol:low|side:buy | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-16 21:49:23] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:reversal_buy|rsi:neutral|vol:low|side:buy | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-16 21:49:47] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:reversal_buy|rsi:neutral|vol:low|side:buy | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-16 21:49:58] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:reversal_buy|rsi:neutral|vol:low|side:buy | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-16 21:50:03] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:buy|rsi:neutral|vol:low|side:buy | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-16 21:50:10] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:reversal_sell|rsi:neutral|vol:low|side:sell | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-16 21:50:45] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:reversal_sell|rsi:neutral|vol:low|side:sell | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-16 21:50:52] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:sell|rsi:neutral|vol:low|side:sell | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-16 21:50:57] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:reversal_buy|rsi:neutral|vol:low|side:buy | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-16 21:51:17] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:reversal_buy|rsi:oversold|vol:low|side:buy | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-16 21:51:32] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:buy|rsi:overbought|vol:low|side:sell | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-16 21:51:37] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:buy|rsi:overbought|vol:low|side:sell | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-16 21:51:42] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:reversal_sell|rsi:neutral|vol:low|side:sell | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-16 21:51:49] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:reversal_sell|rsi:neutral|vol:low|side:sell | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-16 21:52:02] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:reversal_buy|rsi:neutral|vol:low|side:buy | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-16 21:52:10] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:buy|rsi:overbought|vol:low|side:sell | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-16 21:52:15] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:buy|rsi:overbought|vol:low|side:sell | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-16 21:52:45] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:reversal_sell|rsi:overbought|vol:low|side:sell | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-16 21:53:47] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:reversal_buy|rsi:neutral|vol:low|side:buy | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-16 21:54:10] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:reversal_sell|rsi:neutral|vol:low|side:sell | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-16 21:54:16] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:reversal_buy|rsi:oversold|vol:low|side:buy | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-16 22:30:48] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:reversal_buy|rsi:oversold|vol:low|side:buy | {"result": "ENTRY", "profit": 0, "success": 0}
+[2026-02-16 19:39:27] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:neutral|rsi:neutral|vol:low|side:buy | {"result": "ENTRY", "profit": 0.0, "success": 0}
+[2026-02-16 19:39:27] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:neutral|rsi:neutral|vol:low|side:buy | {"result": "ENTRY", "profit": 0.0, "success": 0}
+[2026-02-16 19:39:27] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:neutral|rsi:neutral|vol:low|side:buy | {"result": "ENTRY", "profit": 0.0, "success": 0}
+[2026-02-16 19:40:25] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:neutral|rsi:neutral|vol:low|side:buy | {"result": "ENTRY", "profit": 0.0, "success": 0}
+[2026-02-16 19:40:30] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:neutral|rsi:neutral|vol:low|side:buy | {"result": "ENTRY", "profit": 0.0, "success": 0}
+[2026-02-16 19:40:36] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:neutral|rsi:neutral|vol:low|side:buy | {"result": "ENTRY", "profit": 0.0, "success": 0}
+[2026-02-16 19:41:26] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:neutral|rsi:neutral|vol:low|side:buy | {"result": "ENTRY", "profit": 0.0, "success": 0}
+[2026-02-16 19:41:31] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:neutral|rsi:neutral|vol:low|side:buy | {"result": "ENTRY", "profit": 0.0, "success": 0}
+[2026-02-16 19:41:37] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:neutral|rsi:neutral|vol:low|side:buy | {"result": "ENTRY", "profit": 0.0, "success": 0}
+[2026-02-16 19:43:23] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:neutral|rsi:neutral|vol:low|side:buy | {"result": "ENTRY", "profit": 0.0, "success": 0}
+[2026-02-16 19:43:28] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:neutral|rsi:neutral|vol:low|side:buy | {"result": "ENTRY", "profit": 0.0, "success": 0}
+[2026-02-16 19:43:34] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:neutral|rsi:neutral|vol:low|side:buy | {"result": "ENTRY", "profit": 0.0, "success": 0}
+[2026-02-16 19:47:03] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:neutral|rsi:neutral|vol:low|side:buy | {"result": "ENTRY", "profit": 0.0, "success": 0}
+[2026-02-16 19:47:09] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:neutral|rsi:neutral|vol:low|side:buy | {"result": "ENTRY", "profit": 0.0, "success": 0}
+[2026-02-16 19:47:14] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:neutral|rsi:neutral|vol:low|side:buy | {"result": "ENTRY", "profit": 0.0, "success": 0}
+[2026-02-16 19:48:55] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:neutral|rsi:neutral|vol:low|side:buy | {"result": "ENTRY", "profit": 0.0, "success": 0}
+[2026-02-16 19:49:01] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:neutral|rsi:neutral|vol:low|side:buy | {"result": "ENTRY", "profit": 0.0, "success": 0}
+[2026-02-16 19:49:06] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:neutral|rsi:neutral|vol:low|side:buy | {"result": "ENTRY", "profit": 0.0, "success": 0}
+[2026-02-16 19:49:49] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:neutral|rsi:neutral|vol:low|side:buy | {"result": "ENTRY", "profit": 0.0, "success": 0}
+[2026-02-16 19:52:12] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:neutral|rsi:neutral|vol:low|side:buy | {"result": "ENTRY", "profit": 0.0, "success": 0}
+[2026-02-16 19:52:18] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:neutral|rsi:neutral|vol:low|side:buy | {"result": "ENTRY", "profit": 0.0, "success": 0}
+[2026-02-16 19:52:24] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:neutral|rsi:neutral|vol:low|side:buy | {"result": "ENTRY", "profit": 0.0, "success": 0}
+[2026-02-16 19:57:08] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:neutral|rsi:neutral|vol:low|side:buy | {"result": "ENTRY", "profit": 0.0, "success": 0}
+[2026-02-16 19:57:14] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:neutral|rsi:neutral|vol:low|side:buy | {"result": "ENTRY", "profit": 0.0, "success": 0}
+[2026-02-16 19:57:20] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:neutral|rsi:neutral|vol:low|side:buy | {"result": "ENTRY", "profit": 0.0, "success": 0}
+[2026-02-16 21:42:05] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:neutral|rsi:neutral|vol:low|side:buy | {"result": "ENTRY", "profit": 0.0, "success": 0}
+[2026-02-16 21:42:23] [INFO] [ML_WEIGHT] Halved success contribution (parity) for pattern: trend:neutral|rsi:neutral|vol:low|side:buy | {"trade_id": 1, "time_sec": 30.0, "mode": "halve", "adj_success": 1}
+[2026-02-16 21:42:23] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:neutral|rsi:neutral|vol:low|side:buy | {"result": "ENTRY", "profit": 0.0, "success": 0}
+[2026-02-16 21:42:40] [INFO] [ML_WEIGHT] Halved success contribution (parity) for pattern: trend:neutral|rsi:neutral|vol:low|side:buy | {"trade_id": 2, "time_sec": 30.0, "mode": "halve", "adj_success": 0}
+[2026-02-16 21:42:40] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:neutral|rsi:neutral|vol:low|side:buy | {"result": "ENTRY", "profit": 0.0, "success": 0}
+[2026-02-16 21:42:57] [INFO] [ML_WEIGHT] Ignored small-trade for pattern: trend:neutral|rsi:neutral|vol:low|side:buy | {"trade_id": 1, "time_sec": 30.0, "mode": "ignore"}
+[2026-02-16 21:43:31] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:neutral|rsi:neutral|vol:low|side:buy | {"result": "ENTRY", "profit": 0.0, "success": 0}
+[2026-02-16 21:43:48] [INFO] [ML_WEIGHT] Halved success contribution (parity) for pattern: trend:neutral|rsi:neutral|vol:low|side:buy | {"trade_id": 1, "time_sec": 30.0, "mode": "halve", "adj_success": 1}
+[2026-02-16 21:43:48] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:neutral|rsi:neutral|vol:low|side:buy | {"result": "ENTRY", "profit": 0.0, "success": 0}
+[2026-02-16 21:44:05] [INFO] [ML_WEIGHT] Halved success contribution (parity) for pattern: trend:neutral|rsi:neutral|vol:low|side:buy | {"trade_id": 2, "time_sec": 30.0, "mode": "halve", "adj_success": 0}
+[2026-02-16 21:44:05] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:neutral|rsi:neutral|vol:low|side:buy | {"result": "ENTRY", "profit": 0.0, "success": 0}
+[2026-02-16 21:44:23] [INFO] [ML_WEIGHT] Ignored small-trade for pattern: trend:neutral|rsi:neutral|vol:low|side:buy | {"trade_id": 1, "time_sec": 30.0, "mode": "ignore"}
+[2026-02-16 21:46:39] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:neutral|rsi:neutral|vol:low|side:buy | {"result": "ENTRY", "profit": 0.0, "success": 0}
+[2026-02-16 21:46:56] [INFO] [ML_WEIGHT] Halved success contribution (parity) for pattern: trend:neutral|rsi:neutral|vol:low|side:buy | {"trade_id": 1, "time_sec": 30.0, "mode": "halve", "adj_success": 1}
+[2026-02-16 21:46:56] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:neutral|rsi:neutral|vol:low|side:buy | {"result": "ENTRY", "profit": 0.0, "success": 0}
+[2026-02-16 21:47:13] [INFO] [ML_WEIGHT] Halved success contribution (parity) for pattern: trend:neutral|rsi:neutral|vol:low|side:buy | {"trade_id": 2, "time_sec": 30.0, "mode": "halve", "adj_success": 0}
+[2026-02-16 21:47:13] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:neutral|rsi:neutral|vol:low|side:buy | {"result": "ENTRY", "profit": 0.0, "success": 0}
+[2026-02-16 21:47:31] [INFO] [ML_WEIGHT] Ignored small-trade for pattern: trend:neutral|rsi:neutral|vol:low|side:buy | {"trade_id": 1, "time_sec": 30.0, "mode": "ignore"}
+[2026-02-16 21:52:22] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:neutral|rsi:neutral|vol:low|side:buy | {"result": "ENTRY", "profit": 0.0, "success": 0}
+[2026-02-16 21:52:39] [INFO] [ML_WEIGHT] Halved success contribution (parity) for pattern: trend:neutral|rsi:neutral|vol:low|side:buy | {"trade_id": 1, "time_sec": 30.0, "mode": "halve", "adj_success": 1}
+[2026-02-16 21:52:39] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:neutral|rsi:neutral|vol:low|side:buy | {"result": "ENTRY", "profit": 0.0, "success": 0}
+[2026-02-16 21:52:57] [INFO] [ML_WEIGHT] Halved success contribution (parity) for pattern: trend:neutral|rsi:neutral|vol:low|side:buy | {"trade_id": 2, "time_sec": 30.0, "mode": "halve", "adj_success": 0}
+[2026-02-16 21:52:57] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:neutral|rsi:neutral|vol:low|side:buy | {"result": "ENTRY", "profit": 0.0, "success": 0}
+[2026-02-16 21:53:14] [INFO] [ML_WEIGHT] Ignored small-trade for pattern: trend:neutral|rsi:neutral|vol:low|side:buy | {"trade_id": 1, "time_sec": 30.0, "mode": "ignore"}
+[2026-02-16 22:17:17] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:neutral|rsi:neutral|vol:low|side:buy | {"result": "ENTRY", "profit": 0.0, "success": 0}
+[2026-02-16 22:17:34] [INFO] [ML_WEIGHT] Halved success contribution (parity) for pattern: trend:neutral|rsi:neutral|vol:low|side:buy | {"trade_id": 1, "time_sec": 30.0, "mode": "halve", "adj_success": 1}
+[2026-02-16 22:17:34] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:neutral|rsi:neutral|vol:low|side:buy | {"result": "ENTRY", "profit": 0.0, "success": 0}
+[2026-02-16 22:17:51] [INFO] [ML_WEIGHT] Halved success contribution (parity) for pattern: trend:neutral|rsi:neutral|vol:low|side:buy | {"trade_id": 2, "time_sec": 30.0, "mode": "halve", "adj_success": 0}
+[2026-02-16 22:17:52] [SUCCESS] [ML_LEARNING] ML Brain updated for pattern: trend:neutral|rsi:neutral|vol:low|side:buy | {"result": "ENTRY", "profit": 0.0, "success": 0}
+[2026-02-16 22:18:09] [INFO] [ML_WEIGHT] Ignored small-trade for pattern: trend:neutral|rsi:neutral|vol:low|side:buy | {"trade_id": 1, "time_sec": 30.0, "mode": "ignore"}

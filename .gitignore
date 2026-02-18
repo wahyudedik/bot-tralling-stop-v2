@@ -1,0 +1,6 @@
+/.env
+/.trae
+/test_guard.db
+/chrome_profile
+/venv
+/logs
